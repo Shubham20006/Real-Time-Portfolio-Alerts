@@ -45,7 +45,7 @@ export default function Register() {
   return (
     <AuthLayout
       title="Get a free account"
-      subtitle="Over 50 lakh investors use Screener for finding and tracking stock ideas."
+      subtitle="Over 50 lakh investors use this for finding and tracking stock ideas."
       altText="Already registered?"
       altLink="/login"
       altLinkText="Login here."
