@@ -1,0 +1,131 @@
+.portfolio-manager {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.add-panel {
+  padding: 2rem;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.add-panel h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.add-panel p {
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+}
+
+.add-form-row {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.table-panel {
+  background: var(--white);
+  border-radius: var(--rounded-lg);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+  overflow: hidden;
+}
+
+.portfolio-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.portfolio-table th {
+  background: #f9fafb;
+  padding: 0.75rem 1rem;
+  text-align: left;
+  font-weight: 500;
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.portfolio-table td {
+  padding: 1rem;
+  border-bottom: 1px solid var(--border-color);
+  font-size: 0.875rem;
+}
+
+.portfolio-table tr:last-child td {
+  border-bottom: none;
+}
+
+.action-btn {
+  padding: 0.25rem 0.5rem;
+  border: none;
+  background: none;
+  font-size: 0.875rem;
+  cursor: pointer;
+  border-radius: var(--rounded-md);
+}
+
+.action-btn.edit {
+  color: var(--primary);
+}
+
+.action-btn.edit:hover {
+  background: #eef2ff;
+}
+
+.action-btn.delete {
+  color: var(--danger);
+}
+
+.action-btn.delete:hover {
+  background: #fef2f2;
+}
+
+/* Upload input hiding */
+#excel-upload {
+  display: none;
+}
+
+/* Responsive Media Queries */
+@media (max-width: 768px) {
+  .add-form-row {
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+  .add-form-row > div,
+  .add-form-row > button,
+  .add-form-row > .form-group {
+    flex: 1 1 100% !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 100% !important;
+    text-align: left;
+    margin-bottom: 0.5rem;
+  }
+  .add-form-row .flex.gap-2 {
+    flex-direction: column;
+    margin-top: 0.5rem;
+  }
+  .add-form-row .flex.gap-2 > button {
+    width: 100%;
+  }
+  .portfolio-manager {
+    margin: 1rem auto;
+    padding: 0 0.5rem;
+  }
+  .portfolio-table {
+    min-width: 750px;
+  }
+  .table-panel {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}

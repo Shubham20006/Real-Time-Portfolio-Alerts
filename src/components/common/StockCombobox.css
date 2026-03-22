@@ -1,0 +1,55 @@
+/* Reusable Combobox CSS */
+.combobox-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.combobox-options {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 100%;
+  width: max-content;
+  max-width: 350px;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: var(--rounded-md);
+  margin-top: 4px;
+  max-height: 200px;
+  overflow-y: auto;
+  z-index: 1000;
+  box-shadow: var(--shadow-md);
+  list-style: none;
+  padding: 0;
+}
+
+.combobox-option {
+  padding: 0.5rem 0.75rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.combobox-option:last-child {
+  border-bottom: none;
+}
+
+.combobox-option:hover {
+  background: var(--bg-color);
+}
+
+.cb-ticker {
+  font-weight: 600;
+  color: var(--text-main);
+  min-width: 80px;
+}
+
+.cb-name {
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
