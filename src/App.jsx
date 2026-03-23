@@ -25,7 +25,7 @@ const ProtectedRoute = ({ children }) => {
 const PublicRoute = ({ children }) => {
   const { user } = useAuth();
   if (user) {
-    return <Navigate to="/" replace />;
+    return <Navigate to="/watchlist" replace />;
   }
   return (
     <>
@@ -47,12 +47,12 @@ const AppRoutes = () => {
       <Route path="/register" element={<PublicRoute><Register /></PublicRoute>} />
 
       {/* Protected Routes */}
-      <Route path="/" element={<ProtectedRoute><Home /></ProtectedRoute>} />
+      <Route path="/watchlist" element={<ProtectedRoute><Home /></ProtectedRoute>} />
       <Route path="/profile" element={<ProtectedRoute><Profile /></ProtectedRoute>} />
       <Route path="/alerts" element={<ProtectedRoute><AlertsManager /></ProtectedRoute>} />
       
       {/* Catch All */}
-      <Route path="*" element={<Navigate to="/" replace />} />
+      <Route path="*" element={<Navigate to="/watchlist" replace />} />
     </Routes>
   );
 };

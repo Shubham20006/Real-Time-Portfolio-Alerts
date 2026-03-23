@@ -12,7 +12,7 @@ const registerSchema = z.object({
   confirmEmail: z.string().email('Please confirm your email address'),
   password: z.string()
     .min(8, 'Password must be at least 8 characters long')
-    .regex(/^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@#$%^*\-_])/, 'Password must contain uppercase, lowercase, number, and special character (@, #, $, %, ^, *, -, _)'),
+    .regex(/^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@#$%!^*\-_])/, 'Password must contain uppercase, lowercase, number, and special character (@, #, $, %, !, ^, *, -, _)'),
 }).refine((data) => data.email === data.confirmEmail, {
   message: "Emails don't match",
   path: ['confirmEmail'],

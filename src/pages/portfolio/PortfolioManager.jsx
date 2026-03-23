@@ -24,6 +24,7 @@ export default function PortfolioManager() {
   const [selectedStock, setSelectedStock] = useState(null);
   const [quantity, setQuantity] = useState('');
   const [buyPrice, setBuyPrice] = useState('');
+  const [isEditing, setIsEditing] = useState(false);
   
   const fileInputRef = useRef(null);
 
@@ -46,6 +47,7 @@ export default function PortfolioManager() {
     setSelectedStock(null);
     setQuantity('');
     setBuyPrice('');
+    setIsEditing(false);
     loadPortfolio();
   };
 
@@ -116,7 +118,7 @@ export default function PortfolioManager() {
           
           <div className="flex gap-2" style={{ flex: '0 0 auto' }}>
             <button type="submit" className="btn-primary" style={{ padding: '0.6rem 1.5rem', height: '100%' }}>
-              ADD
+              {isEditing ? 'UPDATE' : 'ADD'}
             </button>
             <button 
               type="button" 
@@ -189,6 +191,7 @@ export default function PortfolioManager() {
                           setSelectedStock({ticker: h.ticker, name: h.name});
                           setQuantity(h.quantity);
                           setBuyPrice(h.buyPrice);
+                          setIsEditing(true);
                         }}>Edit</button>
                         <button className="action-btn delete" onClick={() => handleDelete(h.ticker)}>Delete</button>
                       </div>
